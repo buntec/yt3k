@@ -23,9 +23,9 @@
     "@wxt-dev/module-react": "^1.2.2",
     "jsdom": "^31.0.0",
     "typescript": "^5.9.3",
-    "vite": "^8.1.5",
+    "vite": "^8.3.7",
     "vitest": "^5.0.5",
-    "web-ext": "^10.5.0",
+    "web-ext": "~10.8.0",
     "wxt": "^0.21.3"
   },
   "dependencies": {
@@ -35,6 +35,11 @@
     "lucide-react": "^1.61.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
+  },
+  "overrides": {
+    "addons-linter@10.14.0": {
+      "semver": "^7.8.6"
+    }
   },
   "license": "MIT"
 }
